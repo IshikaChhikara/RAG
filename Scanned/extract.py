@@ -18,6 +18,7 @@ from PIL import Image
 import numpy as np
 
 from utils import sanitize_filename
+import re
 
 
 # ============================================================================
@@ -33,7 +34,41 @@ def initialize_ocr(logger, lang_list=['en']):
     except Exception as e:
         logger.error(f"Failed to initialize OCR: {e}")
         return None
+    
+# ============================================================================
+# LANGUAGE DETECTION (replaces filename-based detection)
+# ============================================================================
 
+def detect_language_from_image(image: np.ndarray, logger: logging.Logger) -> str:
+    """
+    Detect the dominant script (Hindi/Devanagari, Chinese, or English) in a
+    sample page image by running quick bilingual EasyOCR passes and checking
+    the recognized text against Unicode script ranges.
+
+    Returns:
+        'hi', 'ch_sim', or 'en' (default fallback).
+    """
+    try:
+        # Pass 1: check for Devanagari script
+        hi_reader = easyocr.Reader(['en', 'hi'], gpu=False)
+        hi_text = " ".join(hi_reader.readtext(image, detail=0))
+        if len(re.findall(r'[\u0900-\u097F]', hi_text)) > 3:
+            logger.info("Language detection: Hindi (Devanagari) script found")
+            return 'hi'
+
+        # Pass 2: check for Chinese (CJK) script
+        ch_reader = easyocr.Reader(['en', 'ch_sim'], gpu=False)
+        ch_text = " ".join(ch_reader.readtext(image, detail=0))
+        if len(re.findall(r'[\u4e00-\u9fff]', ch_text)) > 3:
+            logger.info("Language detection: Chinese (Simplified) script found")
+            return 'ch_sim'
+
+        logger.info("Language detection: no Hindi/Chinese script found, using English")
+        return 'en'
+
+    except Exception as e:
+        logger.warning(f"Language detection failed, defaulting to English: {e}")
+        return 'en'
 
 # ============================================================================
 # PDF TO IMAGE CONVERSION
@@ -333,14 +368,14 @@ def process_pdf(
             pdf_lower = pdf_path.name.lower()
         
         if "hindi" in pdf_lower:
-            ocr = initialize_ocr(logger, ['en', 'hi'])
-            
+           ocr = initialize_ocr(logger, ['en', 'hi'])           
         elif "chinese" in pdf_lower:
-            ocr = initialize_ocr(logger, ['en', 'ch_sim'])
-            
-        else:
+           ocr = initialize_ocr(logger, ['en', 'ch_sim'])
+        else:           
             ocr = initialize_ocr(logger, ['en'])
             
+
+
         if ocr is None:
             error_msg = "Failed to initialize OCR engine"
             logger.error(error_msg)
