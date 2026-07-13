@@ -1,0 +1,14 @@
+{
+  "pdf_name": "AI 12.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 12.pdf",
+  "pages": 143,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:15:12.379381",
+  "last_updated": "2026-07-13T21:15:12.379394",
+  "cleaned": false,
+  "errors": []
+}

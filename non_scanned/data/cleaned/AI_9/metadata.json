@@ -1,0 +1,17 @@
+{
+  "pdf_name": "AI 9.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 9.pdf",
+  "pages": 5,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:22:05.355008",
+  "last_updated": "2026-07-13T21:22:09.904595",
+  "cleaned": true,
+  "errors": [],
+  "cleaned_at": "2026-07-13T21:22:09.903868",
+  "raw_text_size": 34418,
+  "cleaned_text_size": 33431
+}

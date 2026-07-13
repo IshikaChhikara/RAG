@@ -1,0 +1,17 @@
+{
+  "pdf_name": "AI 14.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 14.pdf",
+  "pages": 72,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:16:41.755288",
+  "last_updated": "2026-07-13T21:22:07.046588",
+  "cleaned": true,
+  "errors": [],
+  "cleaned_at": "2026-07-13T21:22:07.046578",
+  "raw_text_size": 169207,
+  "cleaned_text_size": 159978
+}

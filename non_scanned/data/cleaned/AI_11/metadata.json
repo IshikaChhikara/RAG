@@ -1,0 +1,17 @@
+{
+  "pdf_name": "AI 11.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 11.pdf",
+  "pages": 128,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:14:44.922630",
+  "last_updated": "2026-07-13T21:22:05.893106",
+  "cleaned": true,
+  "errors": [],
+  "cleaned_at": "2026-07-13T21:22:05.893098",
+  "raw_text_size": 270969,
+  "cleaned_text_size": 254817
+}

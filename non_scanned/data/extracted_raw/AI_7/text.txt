@@ -1,0 +1,1824 @@
+============================================================
+PAGE 1
+============================================================
+
+Introduction to Artificial Intelligence and
+Fundamental Concepts
+Dr. Melike PALSÜ KURT
+
+============================================================
+PAGE 2
+============================================================
+
+What Will We Learn?
+• What is Artificial Intelligence?
+• Can Machines Think, and How Can They Think?
+• Turing Test
+• Chinese Room
+• The AI Lifecycle
+• What Can Artificial Intelligence Do?
+• What Can Artificial Intelligence Not Do?
+• Fundamental Concepts
+• Types of Data
+• Data Preprocessing
+• Feature Engineering
+• Good Practice Examples
+
+============================================================
+PAGE 3
+============================================================
+
+What is Artificial Intelligence?
+
+============================================================
+PAGE 4
+============================================================
+
+What is Artificial Intelligence?
+In its most general form, artificial intelligence
+(AI) is defined as the ability of a computer or
+a robot controlled by a computer to perform
+various tasks in a manner similar to
+intelligent beings.
+National Artificial Intelligence Strategy of
+Türkiye 2021 - 2025
+
+============================================================
+PAGE 5
+============================================================
+
+What is Artificial Intelligence?
+Although it does not yet
+Narrow AI is effective
+exist, General AI is
+only in the specific
+expected to function like
+areas it has been
+human intelligence.
+trained for, unlike
+The main challenge in
+human intelligence; it
+creating General AI is
+deals with a specific
+modeling the world in a
+system and a specific
+consistent and useful
+problem.
+way with its entire body
+of knowledge.
+For example: fraud
+detection, facial
+recognition, or social
+recommendations, etc.
+
+============================================================
+PAGE 6
+============================================================
+
+The Dartmouth
+Summer Research Project
+1956
+Initially, the program was planned with the
+participation of 11 mathematicians, but over the
+two-month period, many more scientists joined.
+Among these scientists were:
+•John McCarthy, who was awarded multiple times
+for his work on AI and is the developer of Lisp, one
+of the oldest and most powerful programming
+languages,
+•Marvin Lee Minsky, co-founder of the AI
+Laboratory established at the Massachusetts
+Institute of Technology, and
+•John Nash, the legendary American
+mathematician known for his work in game theory,
+differential geometry, and partial differential
+equations.
+
+============================================================
+PAGE 7
+============================================================
+
+The Intelligence Revolution:
+The Birth of Artificial Intelligence
+The first meeting of the conference was organized
+by mathematics professor John McCarthy.
+McCarthy proposed that any feature of learning or
+intelligence could, in principle, be precisely
+described in order for a machine to simulate it.
+Researchers gathered around this proposal began
+to explore ways to make machines more
+intelligent and started investigating how to better
+understand human intelligence by forming a
+general framework.
+
+============================================================
+PAGE 8
+============================================================
+
+The Intelligence Revolution:
+The Birth of Artificial Intelligence
+❝A student in physics might reasonably feel that all the
+good ideas have already been taken by Galileo,
+Newton, Einstein, and the rest.
+AI, on the other hand, still has openings for several full-
+time Einsteins and Edisons.❞
+Russell, S. J., & Norvig, P. (2010). Artificial intelligence a
+modern approach. London.
+
+============================================================
+PAGE 9
+============================================================
+
+The Intelligence Revolution
+John Hopfield and Geoffrey Hinton, who
+developed artificial neural networks (ANN) and
+foundational methods for machine learning with
+the help of physics, were awarded the 2024 Nobel
+Prize in Physics for their "fundamental discoveries
+and inventions enabling machine learning through
+artificial neural networks.»
+Hopfield invented a method for constructing a
+relational memory system capable of storing and
+reconstructing patterns such as images,
+information, and other types of data.
+Hinton, on the other hand, invented a technique
+that can identify features in data without human
+intervention, enabling tasks like recognizing
+specific elements in images.
+
+============================================================
+PAGE 10
+============================================================
+
+The Intelligence Revolution
+The 2024 Nobel Prize in Chemistry was
+awarded to David Baker for his work in
+computational protein design, and to Demis
+Hassabis and John Jumper for their
+contributions to protein structure prediction.
+Wedell, Hassabis, and Jumper stated that their
+AI model AlphaFold2, which can predict the
+structure of nearly all 200 million proteins, has
+been made available for public use.
+Adam Smith, president of the world’s oldest scientific
+academy, the Royal Society, stated that the award
+given to the developers of AlphaFold shows that “the
+transformative role of artificial intelligence in science
+is clearly recognized.”
+
+============================================================
+PAGE 11
+============================================================
+
+Can Machines Think, and If So, How?
+❝It becomes evident that no devilish intelligence is needed to understand these
+marvelous machines of our time. Mere common sense suffices.❞
+Cahit ARF
+Cahit Arf’s article “Can Machines Think, and If So,
+How?” addresses fundamental questions in the
+fields of artificial intelligence and machine
+learning.
+In this article, Arf discusses whether machines can
+possess human-like thinking abilities and how
+such a process might be realized. Drawing on his
+deep expertise in mathematics and computer
+science, he sheds light on the future potential of
+machines' cognitive capacities.
+
+============================================================
+PAGE 12
+============================================================
+
+When Is a System Considered «Intelligent»?
+Thinking Like a Human Thinking Rationally
+"The exciting new effort to make comput- ers think "The study of mental faculties through the use of
+. . . machines with minds, in the full and literal computational models." (Charniak ve McDermott,
+sense." (Haugeland, 1985) 1985)
+"[The automation of] activities that we associate
+with human thinking, activities such as decision- "The study of the computations that make it
+making, problem solv- ing, learning ..." (Bellman, possible to perceive, reason, and act ." (Winston,
+1978) 1992)
+Acting Like a Human Acting Rationally
+"The art of creating machines that per- form "Computational Intelligence is the study of the
+functions that require intelligence when performed design of intelligent agents." (Poole et al., 1998)
+by people." (Kurzweil, 1990)
+"The study of how to make computers do things at "AI ...is concerned with intelligent be- havior in
+which, at the moment, people are better." (Rich ve artifacts." (Nilsson, 1998)
+Knight, 1991)
+
+============================================================
+PAGE 13
+============================================================
+
+Acting Like a Human: The Turing Test
+The Turing Test is a test proposed in 1950 by British
+mathematician and computer scientist Alan
+Turing, designed to evaluate whether a machine
+can exhibit intelligent behavior equivalent to, or
+indistinguishable from, that of a human.
+In this test:
+•A judge (a human) communicates in writing with
+both a human and a machine (typically a computer
+program),
+•The judge tries to determine which is the human
+and which is the machine,
+•If the judge cannot reliably distinguish the
+machine’s responses from the human’s, the
+machine is said to have passed the Turing Test.
+
+============================================================
+PAGE 14
+============================================================
+
+Chinese Room
+Chinese Room, proposed by John Searle in 1980, is a
+thought experiment. This experiment addresses the
+question of whether artificial intelligence can truly
+"understand" or gain consciousness. Searle argues that
+the ability of a computer program to process human
+language does not mean that the program actually
+understands the meaning or experiences mental states.
+In the experiment, a person who does not know Chinese
+sits inside a room and responds to Chinese questions
+from outside using a complex rulebook — producing
+Chinese answers by simply following the instructions.
+People outside the room may believe that the person
+inside understands Chinese. However, the person in the
+room does not actually understand Chinese; they are
+merely generating appropriate responses by following
+predefined rules.
+
+============================================================
+PAGE 15
+============================================================
+
+AI: A Melting Pot of Interdisciplinary Theories
+Probability Bayes Rule(Bayes, 1763)
+Mathematics Least Squares Regression(Gauss, 1795)
+Logic First-order Logic (Frege, 1893)
+Statistics Maximum Likelihood (Fisher, 1922)
+Artificial Neural Networks (McCulloch/Pitts,
+Neuroscience
+1943)
+Economics Minimax Games (von Neumann, 1944)
+Stochastic Gradient Descent
+Optimization
+(Robbind/Monro, 1951)
+Algorithms Uniform Cost Search (Dijkstra, 1956)
+Control Theory Value Iteration (Bellman, 1957)
+
+============================================================
+PAGE 16
+============================================================
+
+The Artificial Intelligence Lifecycle
+Gartner, 2024.
+
+============================================================
+PAGE 17
+============================================================
+
+The Artificial Intelligence Lifecycle
+Too Much Confidence
+❝Machines will be capable, ❝I visualize a time when we
+❝Within ten years,
+within twenty years, of doing will be to robots what dogs
+the problems of
+any work a man can do. ❞ are to humans, and I’m
+artificial intelligence
+Herbert Simon rooting for the machines.❞
+will be substantially
+Claude Shannon
+solved.❞
+Marvin Minsky
+
+============================================================
+PAGE 18
+============================================================
+
+The Artificial Intelligence Lifecycle
+The First Disappointment – The First AI Winter
+The Automatic Language Processing
+Advisory Committee (ALPAC) published a
+report in 1966 concluding that “machine
+translation of general scientific texts is not
+achievable, and likely will not be in the near
+future.”
+After spending 20 million dollars, the
+National Academy of Sciences,
+Engineering, and Medicine terminated
+government funding for AI research based
+on this report.
+
+============================================================
+PAGE 19
+============================================================
+
+The Artificial Intelligence Lifecycle
+The Second AI Winter
+There was no single event that triggered the Second AI
+Winter; rather, it emerged from the accumulation of
+several factors:
+• Unfulfilled Promises:
+In the 1980s, exaggerated claims and unfulfilled
+promises in the field of AI raised expectations. During
+this period, researchers and companies asserted that
+artificial intelligence would soon be able to replicate
+human intelligence and solve complex problems.
+However, most of these promises were not realized.
+• Technological Limitations:
+In the early 1980s, hardware and software technologies
+were not advanced enough to provide the computing
+power and data storage capacity required by AI
+research.
+
+============================================================
+PAGE 20
+============================================================
+
+The Artificial Intelligence Lifecycle
+The Second AI Winter
+There was no single event that triggered the Second AI
+Winter; rather, it resulted from the accumulation of
+several factors:
+• Reduction in Funding:
+The inability of AI projects to deliver expected results
+and their commercial failures led to significant
+budget cuts, particularly in government and private
+sector funding. This caused a slowdown in research
+and development.
+• Disappointment and Skepticism:
+The failure to meet rising expectations in AI led to
+disappointment and a skeptical attitude in both
+academic and industrial circles. As a result, interest
+from researchers and investors declined.
+
+============================================================
+PAGE 21
+============================================================
+
+What can AI do?
+
+============================================================
+PAGE 22
+============================================================
+
+Adoption Rates of AI Tasks in Industry
+
+============================================================
+PAGE 23
+============================================================
+
+What Can’t Artificial Intelligence Do?
+The “argument from disability” makes the claim that “a machine can never do X.”
+As examples of X, Turing lists the following:
+• Be kind, • make someone fall in love
+• resourceful, with it,
+• beautiful, • learn from experience,
+• friendly, • use words properly,
+• have initiative, • be the subject of its own
+• have a sense of humor, thought,
+• tell right from wrong, • have as much diversity of
+• make mistakes, behavior as man,
+• fall in love, • do something really new.
+• enjoy strawberries and
+cream,
+
+============================================================
+PAGE 24
+============================================================
+
+Artificial Intelligence Is Not a Superhero!
+
+============================================================
+PAGE 25
+============================================================
+
+When Should AI be Used?
+
+============================================================
+PAGE 26
+============================================================
+
+The Right Formula for Deciding on AI Use
+3. Data
+1. Use Cases
+Do you have relevant data
+What are the effective,
+for the selected use
+measurable, and quickly
+cases?
+solvable use cases?
+4. Technology
+Considering the existing
+skills and available data,
+what techniques can be
+2. Skills
+applied to solve the
+Do you have the
+problem?
+necessary skills to apply
+AI techniques?
+5. Organization
+Based on the outcomes of
+concept studies, what is
+the organization's area of
+domain expertise?
+
+============================================================
+PAGE 27
+============================================================
+
+Core Concepts
+
+============================================================
+PAGE 28
+============================================================
+
+Core Concepts
+Artificial
+Intelligence Artificial Intelligence: In its broadest
+sense, it refers to the ability of a computer
+or a computer-controlled robot to perform
+tasks typically requiring human
+Machine
+intelligence.
+Learning
+Machine Learning: A subfield of AI that
+learns from examples.
+Data Science: The collection of techniques
+used to extract value from large volumes
+of data.
+Data
+Science
+
+============================================================
+PAGE 29
+============================================================
+
+Basic Terminology
+
+============================================================
+PAGE 30
+============================================================
+
+Basic Terminology
+Data Point
+Player → Position
+Position
+Name Height (cm) Weight (kg)
+𝑥 → 𝑦
+𝑖 𝑖
+Goalkeeper
+Player 1 182 77
+Feature
+Right Back
+Player 2 175 69
+Vector
+𝑥 = ℎ𝑒𝑖𝑔ℎ𝑡, 𝑤𝑒𝑖𝑔ℎ𝑡 , 𝑖 = 1, 2, . . . , 11.
+Center Back 𝑖
+Player 3 188 83
+Midfielder
+Player 4 190 85 𝑦 = 1, 2, …, 9.
+𝑖
+Left Winger
+Player 5 178 73
+Dataset
+Striker
+Player 6 180 75
+Midfielder
+Player 7 185 78
+Right Winger
+Player 8 179 74
+Center Back
+Player 9 183 76
+Left Winger
+Player 10 177 70
+Forward
+Player 11 174 72
+Feature Label
+
+============================================================
+PAGE 31
+============================================================
+
+Basic Terminology
+Input Output
+
+============================================================
+PAGE 32
+============================================================
+
+What is Data?
+
+============================================================
+PAGE 33
+============================================================
+
+What is Data?
+Daily Data Production: 2.5 – 2.9 Billion GB
+This volume continues to grow steadily due to
+factors such as:
+• increased internet usage,
+• social media interactions,
+• growing data usage by businesses,
+• the widespread adoption of smart devices, and
+• the expansion of innovative technologies like the
+Internet of Things (IoT).
+
+============================================================
+PAGE 34
+============================================================
+
+What is Data?
+Even if your data
+is coal, with
+proper
+classification
+and processing,
+it can turn into a
+diamond.
+
+============================================================
+PAGE 35
+============================================================
+
+DIKW Pyramid
+Data→ Information → Knowledge → Wisdom
+
+============================================================
+PAGE 36
+============================================================
+
+DIKW Pyramid
+Knowledge…
+Information: Processed, organized, or
+structured data that gains meaning
+through contextual or relational
+connections.
+Data: Raw facts and figures without
+context. On their own, they may be
+qualitative or quantitative, but they do not
+carry meaning until interpreted.
+
+============================================================
+PAGE 37
+============================================================
+
+DIKW Pyramid
+Wisdom:
+The highest level of understanding. It
+involves the application of knowledge to
+enable sound and ethical decisions and
+predictions about the future. Wisdom is
+knowing what the next step should be,
+what needs to be done in the long term,
+and why it matters.
+Knowledge:
+A synthesis of information from various sources
+that provides a more comprehensive
+understanding of a topic or situation. Acquired
+knowledge is information combined with
+experience, context, interpretation, and
+reflection.
+
+============================================================
+PAGE 38
+============================================================
+
+DIKW Pyramid
+Data • 3024 x 4032 photo.
+Information • A cat.
+• My neighbor’s cat,
+Knowledge
+Sütlaç.
+
+============================================================
+PAGE 39
+============================================================
+
+Data-Driven Approach
+The term "data-driven" refers to a
+decision-making approach based on
+concrete data and analysis rather than
+intuition or guesswork.
+Today, businesses, governments, and other
+organizations adopt the data-driven
+approach to guide their strategic decisions,
+policies, and improvements.
+This approach goes beyond intuitive
+predictions and aims to make more
+conscious and objective decisions by
+leveraging the power of data and analytics.
+
+============================================================
+PAGE 40
+============================================================
+
+Data Types
+Büyük Veri ve Yapay Zeka Uygulamaları Dairesi Başkanlığı
+
+============================================================
+PAGE 41
+============================================================
+
+Structured vs. Unstructured Data
+• Can be viewed in rows,
+•Cannot be viewed in rows,
+columns, and relational
+columns, or relational
+databases
+databases
+• Numbers, dates, and
+•Images, audio, video, word
+strings
+processing files, emails,
+spreadsheets
+• Comprises
+approximately 20% of
+•Comprises approximately
+enterprise data
+80% of enterprise data
+(Gartner)
+(Gartner)
+• Requires less storage
+•Requires more storage
+space
+space
+• Easier to manage and
+•Harder to manage and
+protect with traditional
+protect with legacy
+solutions
+solutions
+
+============================================================
+PAGE 42
+============================================================
+
+Structured vs. Unstructured Data
+EXAMPLE STRUCTURED PART UNSTRUCTURED PART
+Who called, who answered, Audio recording of the
+Phone Calls
+and the time of the call conversation
+Date of submission, who
+Content of open-ended
+Insurance Forms filled it out, who wrote it,
+questions
+and the type of request
+Date published, host name, Audio recording and
+Podcasts
+and podcast category transcript of the podcast
+Timestamp, source
+Server Logs microservice, and log level Content of the log
+(info, error, debug, etc.)
+
+============================================================
+PAGE 43
+============================================================
+
+Real vs. Synthetic Data
+REAL DATA SYNTHETİC DATA
+• Data obtained from • Data derived from real
+natural environments data or entirely created
+and originating from through artificial means,
+real-world events or possessing similar
+situations. characteristics to real-
+world data but not
+directly based on actual
+events or behaviors.
+
+============================================================
+PAGE 44
+============================================================
+
+Biased Data
+• It refers to the inadequacy of
+available data to represent the
+problem space, population, or the
+phenomenon being studied.
+• In most large data spaces, it is
+observed that the data is biased.
+• If the data used for training a model
+is biased, the model outputs are
+likely to be biased as well.
+
+============================================================
+PAGE 45
+============================================================
+
+Biased Data
+A model learns from the data it is given —
+biased input results in biased output.
+
+============================================================
+PAGE 46
+============================================================
+
+High-Quality Data
+AI applications succeed when
+they are powered by the right
+amount of quality data.
+
+============================================================
+PAGE 47
+============================================================
+
+High-Quality Data
+Clean Data: Data that has been cleaned of inconsistencies and errors.
+Relevant Data: Data that is directly related to the problem and
+contributes to its solution.
+Diversity: Data that includes different scenarios and variations to improve
+model generalization.
+Balanced Data: Data that fairly represents each class in classification
+problems and does not contain bias.
+Up-to-Date Data: Data that reflects the current state of the problem and
+has not lost its relevance.
+Accessibility: Data that can be easily accessed and processed when
+needed.
+Legal Compliance: Data that is collected and used in accordance with
+legal regulations.
+
+============================================================
+PAGE 48
+============================================================
+
+High-Quality Data
+So, how do we obtain high-quality
+data?
+
+============================================================
+PAGE 49
+============================================================
+
+Data Preprocessing
+
+============================================================
+PAGE 50
+============================================================
+
+Data Preprocessing
+Consists of 6 stages:
+•Data Collection
+•Data Operations
+•Modeling and Development
+•Deployment
+•Results Collection
+•Validation
+Transitions between steps do not have to be sequential.
+
+============================================================
+PAGE 51
+============================================================
+
+An Overview of Data Preprocessing
+
+============================================================
+PAGE 52
+============================================================
+
+Feature Engineering
+
+============================================================
+PAGE 53
+============================================================
+
+What is Feature Engineering?
+Feature engineering is the
+process of preparing datasets to ❝ Coming up with features is difficult, time-
+consuming, requires expert knowledge. ‘Applied
+be used in machine learning
+machine learning’ is basically feature engineering.❞
+models.
+Andrew NG
+In this process, more
+meaningful and modeling-
+relevant features are extracted,
+selected, transformed, and
+created from raw data.
+
+============================================================
+PAGE 54
+============================================================
+
+What is Feature Engineering?
+Cartesian
+Coordinate System
+Transformed Space
+Original Space
+(𝑥, 𝑦)
+(𝜃, 𝑟)
+Polar Coordinate
+System
+
+============================================================
+PAGE 55
+============================================================
+
+What is Feature Engineering?
+Structuring Phase
+Unstructured Feature Extraction and New
+Data Learning Unstructured Data
+s
+e
+c Data Final
+r
+u Merging Dataset Modeling
+o
+S
+a
+t a Structured Feature Enhancement, Optimally
+D Creation, and Selection
+Data Structured Data
+Understanding Optimization Evaluation
+
+============================================================
+PAGE 56
+============================================================
+
+Good Practice Examples
+
+============================================================
+PAGE 57
+============================================================
+
+Good Practice Examples
+Turkish Brain Project
+The Digital Eye - Mammography
+Digital Youth Artificial Intelligence Ecosystem
+AI Transformation in the Public Sector (KAYZED)
+
+============================================================
+PAGE 58
+============================================================
+
+Thank You
+
+--- Table 1 (from Page 1) ---
+
+|  |
+| --- |
+| Introduction to Artificial Intelligence and
+Fundamental Concepts
+Dr. Melike PALSÜ KURT |
+
+--- Table 1 (from Page 2) ---
+
+|  |  | What Will We Learn?
+• What is Artificial Intelligence?
+• Can Machines Think, and How Can They Think?
+• Turing Test
+• Chinese Room
+• The AI Lifecycle
+• What Can Artificial Intelligence Do?
+• What Can Artificial Intelligence Not Do?
+• Fundamental Concepts
+• Types of Data
+• Data Preprocessing
+• Feature Engineering
+• Good Practice Examples |
+| --- | --- | --- |
+|  |  | What Will We Learn? |
+
+--- Table 1 (from Page 3) ---
+
+|  |
+| --- |
+| What is Artificial Intelligence? |
+
+--- Table 1 (from Page 4) ---
+
+|  |  | What is Artificial Intelligence?
+In its most general form, artificial intelligence
+(AI) is defined as the ability of a computer or
+a robot controlled by a computer to perform
+various tasks in a manner similar to
+intelligent beings.
+National Artificial Intelligence Strategy of
+Türkiye 2021 - 2025 |
+| --- | --- | --- |
+|  |  | What is Artificial Intelligence? |
+
+--- Table 1 (from Page 5) ---
+
+|  |  | What is Artificial Intelligence?
+Although it does not yet
+Narrow AI is effective
+exist, General AI is
+only in the specific
+expected to function like
+areas it has been
+human intelligence.
+trained for, unlike
+The main challenge in
+human intelligence; it
+creating General AI is
+deals with a specific
+modeling the world in a
+system and a specific
+consistent and useful
+problem.
+way with its entire body
+of knowledge.
+For example: fraud
+detection, facial
+recognition, or social
+recommendations, etc. |
+| --- | --- | --- |
+|  |  | What is Artificial Intelligence? |
+
+--- Table 1 (from Page 6) ---
+
+|  |  | The Dartmouth
+Summer Research Project
+1956
+Initially, the program was planned with the
+participation of 11 mathematicians, but over the
+two-month period, many more scientists joined.
+Among these scientists were:
+•John McCarthy, who was awarded multiple times
+for his work on AI and is the developer of Lisp, one
+of the oldest and most powerful programming
+languages,
+•Marvin Lee Minsky, co-founder of the AI
+Laboratory established at the Massachusetts
+Institute of Technology, and
+•John Nash, the legendary American
+mathematician known for his work in game theory,
+differential geometry, and partial differential
+equations. |
+| --- | --- | --- |
+|  |  | The Dartmouth
+Summer Research Project
+1956 |
+
+--- Table 1 (from Page 7) ---
+
+|  |  | The Intelligence Revolution:
+The Birth of Artificial Intelligence
+The first meeting of the conference was organized
+by mathematics professor John McCarthy.
+McCarthy proposed that any feature of learning or
+intelligence could, in principle, be precisely
+described in order for a machine to simulate it.
+Researchers gathered around this proposal began
+to explore ways to make machines more
+intelligent and started investigating how to better
+understand human intelligence by forming a
+general framework. |
+| --- | --- | --- |
+|  |  | The Intelligence Revolution:
+The Birth of Artificial Intelligence |
+
+--- Table 1 (from Page 8) ---
+
+|  |  | The Intelligence Revolution:
+The Birth of Artificial Intelligence
+❝A student in physics might reasonably feel that all the
+good ideas have already been taken by Galileo,
+Newton, Einstein, and the rest.
+AI, on the other hand, still has openings for several full-
+time Einsteins and Edisons.❞
+Russell, S. J., & Norvig, P. (2010). Artificial intelligence a
+modern approach. London. |
+| --- | --- | --- |
+|  |  | The Intelligence Revolution:
+The Birth of Artificial Intelligence |
+
+--- Table 1 (from Page 9) ---
+
+|  |  | The Intelligence Revolution
+John Hopfield and Geoffrey Hinton, who
+developed artificial neural networks (ANN) and
+foundational methods for machine learning with
+the help of physics, were awarded the 2024 Nobel
+Prize in Physics for their "fundamental discoveries
+and inventions enabling machine learning through
+artificial neural networks.»
+Hopfield invented a method for constructing a
+relational memory system capable of storing and
+reconstructing patterns such as images,
+information, and other types of data.
+Hinton, on the other hand, invented a technique
+that can identify features in data without human
+intervention, enabling tasks like recognizing
+specific elements in images. |
+| --- | --- | --- |
+|  |  | The Intelligence Revolution |
+
+--- Table 1 (from Page 10) ---
+
+|  |  | The Intelligence Revolution
+The 2024 Nobel Prize in Chemistry was
+awarded to David Baker for his work in
+computational protein design, and to Demis
+Hassabis and John Jumper for their
+contributions to protein structure prediction.
+Wedell, Hassabis, and Jumper stated that their
+AI model AlphaFold2, which can predict the
+structure of nearly all 200 million proteins, has
+been made available for public use.
+Adam Smith, president of the world’s oldest scientific
+academy, the Royal Society, stated that the award
+given to the developers of AlphaFold shows that “the
+transformative role of artificial intelligence in science
+is clearly recognized.” |
+| --- | --- | --- |
+|  |  | The Intelligence Revolution |
+
+--- Table 1 (from Page 11) ---
+
+|  |  | Can Machines Think, and If So, How?
+❝It becomes evident that no devilish intelligence is needed to understand these
+marvelous machines of our time. Mere common sense suffices.❞
+Cahit ARF
+Cahit Arf’s article “Can Machines Think, and If So,
+How?” addresses fundamental questions in the
+fields of artificial intelligence and machine
+learning.
+In this article, Arf discusses whether machines can
+possess human-like thinking abilities and how
+such a process might be realized. Drawing on his
+deep expertise in mathematics and computer
+science, he sheds light on the future potential of
+machines' cognitive capacities. |
+| --- | --- | --- |
+|  |  | Can Machines Think, and If So, How? |
+
+--- Table 1 (from Page 12) ---
+
+|  |  | When Is a System Considered «Intelligent»?
+Thinking Like a Human Thinking Rationally
+"The exciting new effort to make comput- ers think "The study of mental faculties through the use of
+. . . machines with minds, in the full and literal computational models." (Charniak ve McDermott,
+sense." (Haugeland, 1985) 1985)
+"[The automation of] activities that we associate
+with human thinking, activities such as decision- "The study of the computations that make it
+making, problem solv- ing, learning ..." (Bellman, possible to perceive, reason, and act ." (Winston,
+1978) 1992)
+Acting Like a Human Acting Rationally
+"The art of creating machines that per- form "Computational Intelligence is the study of the
+functions that require intelligence when performed design of intelligent agents." (Poole et al., 1998)
+by people." (Kurzweil, 1990)
+"The study of how to make computers do things at "AI ...is concerned with intelligent be- havior in
+which, at the moment, people are better." (Rich ve artifacts." (Nilsson, 1998)
+Knight, 1991) |
+| --- | --- | --- |
+|  |  | When Is a System Considered «Intelligent»? |
+|  |  | Thinking Like a Human |
+| nan | nan | "The exciting new effort to make comput- ers think
+. . . machines with minds, in the full and literal
+sense." (Haugeland, 1985)
+"[The automation of] activities that we associate
+with human thinking, activities such as decision-
+making, problem solv- ing, learning ..." (Bellman,
+1978) |
+| nan | nan | Acting Like a Human |
+
+--- Table 1 (from Page 13) ---
+
+|  |  | Acting Like a Human: The Turing Test
+The Turing Test is a test proposed in 1950 by British
+mathematician and computer scientist Alan
+Turing, designed to evaluate whether a machine
+can exhibit intelligent behavior equivalent to, or
+indistinguishable from, that of a human.
+In this test:
+•A judge (a human) communicates in writing with
+both a human and a machine (typically a computer
+program),
+•The judge tries to determine which is the human
+and which is the machine,
+•If the judge cannot reliably distinguish the
+machine’s responses from the human’s, the
+machine is said to have passed the Turing Test. |
+| --- | --- | --- |
+|  |  | Acting Like a Human: The Turing Test |
+
+--- Table 1 (from Page 14) ---
+
+|  |  | Chinese Room
+Chinese Room, proposed by John Searle in 1980, is a
+thought experiment. This experiment addresses the
+question of whether artificial intelligence can truly
+"understand" or gain consciousness. Searle argues that
+the ability of a computer program to process human
+language does not mean that the program actually
+understands the meaning or experiences mental states.
+In the experiment, a person who does not know Chinese
+sits inside a room and responds to Chinese questions
+from outside using a complex rulebook — producing
+Chinese answers by simply following the instructions.
+People outside the room may believe that the person
+inside understands Chinese. However, the person in the
+room does not actually understand Chinese; they are
+merely generating appropriate responses by following
+predefined rules. |
+| --- | --- | --- |
+|  |  | Chinese Room |
+
+--- Table 1 (from Page 15) ---
+
+|  |  | AI: A Melting Pot of Interdisciplinary Theories
+Probability Bayes Rule(Bayes, 1763)
+Mathematics Least Squares Regression(Gauss, 1795)
+Logic First-order Logic (Frege, 1893)
+Statistics Maximum Likelihood (Fisher, 1922)
+Artificial Neural Networks (McCulloch/Pitts,
+Neuroscience
+1943)
+Economics Minimax Games (von Neumann, 1944)
+Stochastic Gradient Descent
+Optimization
+(Robbind/Monro, 1951)
+Algorithms Uniform Cost Search (Dijkstra, 1956)
+Control Theory Value Iteration (Bellman, 1957) |
+| --- | --- | --- |
+|  |  | AI: A Melting Pot of Interdisciplinary Theories |
+
+--- Table 2 (from Page 15) ---
+
+| Probability | Bayes Rule(Bayes, 1763) |
+| --- | --- |
+| Mathematics | Least Squares Regression(Gauss, 1795) |
+| Logic | First-order Logic (Frege, 1893) |
+| Statistics | Maximum Likelihood (Fisher, 1922) |
+| Neuroscience | Artificial Neural Networks (McCulloch/Pitts,
+1943) |
+| Economics | Minimax Games (von Neumann, 1944) |
+| Optimization | Stochastic Gradient Descent
+(Robbind/Monro, 1951) |
+| Algorithms | Uniform Cost Search (Dijkstra, 1956) |
+| Control Theory | Value Iteration (Bellman, 1957) |
+
+--- Table 1 (from Page 16) ---
+
+|  |  | The Artificial Intelligence Lifecycle
+Gartner, 2024. |
+| --- | --- | --- |
+|  |  | The Artificial Intelligence Lifecycle |
+
+--- Table 1 (from Page 17) ---
+
+|  |  | The Artificial Intelligence Lifecycle
+Too Much Confidence
+❝Machines will be capable, ❝I visualize a time when we
+❝Within ten years,
+within twenty years, of doing will be to robots what dogs
+the problems of
+any work a man can do. ❞ are to humans, and I’m
+artificial intelligence
+Herbert Simon rooting for the machines.❞
+will be substantially
+Claude Shannon
+solved.❞
+Marvin Minsky |
+| --- | --- | --- |
+|  |  | The Artificial Intelligence Lifecycle
+Too Much Confidence |
+
+--- Table 1 (from Page 18) ---
+
+|  |  | The Artificial Intelligence Lifecycle
+The First Disappointment – The First AI Winter
+The Automatic Language Processing
+Advisory Committee (ALPAC) published a
+report in 1966 concluding that “machine
+translation of general scientific texts is not
+achievable, and likely will not be in the near
+future.”
+After spending 20 million dollars, the
+National Academy of Sciences,
+Engineering, and Medicine terminated
+government funding for AI research based
+on this report. |
+| --- | --- | --- |
+|  |  | The Artificial Intelligence Lifecycle
+The First Disappointment – The First AI Winter |
+
+--- Table 1 (from Page 19) ---
+
+|  |  | The Artificial Intelligence Lifecycle
+The Second AI Winter
+There was no single event that triggered the Second AI
+Winter; rather, it emerged from the accumulation of
+several factors:
+• Unfulfilled Promises:
+In the 1980s, exaggerated claims and unfulfilled
+promises in the field of AI raised expectations. During
+this period, researchers and companies asserted that
+artificial intelligence would soon be able to replicate
+human intelligence and solve complex problems.
+However, most of these promises were not realized.
+• Technological Limitations:
+In the early 1980s, hardware and software technologies
+were not advanced enough to provide the computing
+power and data storage capacity required by AI
+research. |
+| --- | --- | --- |
+|  |  | The Artificial Intelligence Lifecycle
+The Second AI Winter |
+
+--- Table 1 (from Page 20) ---
+
+|  |  | The Artificial Intelligence Lifecycle
+The Second AI Winter
+There was no single event that triggered the Second AI
+Winter; rather, it resulted from the accumulation of
+several factors:
+• Reduction in Funding:
+The inability of AI projects to deliver expected results
+and their commercial failures led to significant
+budget cuts, particularly in government and private
+sector funding. This caused a slowdown in research
+and development.
+• Disappointment and Skepticism:
+The failure to meet rising expectations in AI led to
+disappointment and a skeptical attitude in both
+academic and industrial circles. As a result, interest
+from researchers and investors declined. |
+| --- | --- | --- |
+|  |  | The Artificial Intelligence Lifecycle
+The Second AI Winter |
+
+--- Table 1 (from Page 21) ---
+
+|  |  | What can AI do? |
+| --- | --- | --- |
+|  |  | What can AI do? |
+
+--- Table 1 (from Page 22) ---
+
+|  |  | Adoption Rates of AI Tasks in Industry |
+| --- | --- | --- |
+|  |  | Adoption Rates of AI Tasks in Industry |
+
+--- Table 1 (from Page 23) ---
+
+|  |  | What Can’t Artificial Intelligence Do?
+The “argument from disability” makes the claim that “a machine can never do X.”
+As examples of X, Turing lists the following:
+• Be kind, • make someone fall in love
+• resourceful, with it,
+• beautiful, • learn from experience,
+• friendly, • use words properly,
+• have initiative, • be the subject of its own
+• have a sense of humor, thought,
+• tell right from wrong, • have as much diversity of
+• make mistakes, behavior as man,
+• fall in love, • do something really new.
+• enjoy strawberries and
+cream, |
+| --- | --- | --- |
+|  |  | What Can’t Artificial Intelligence Do? |
+
+--- Table 1 (from Page 24) ---
+
+|  |  | Artificial Intelligence Is Not a Superhero! |
+| --- | --- | --- |
+|  |  | Artificial Intelligence Is Not a Superhero! |
+
+--- Table 1 (from Page 25) ---
+
+|  |  | When Should AI be Used? |
+| --- | --- | --- |
+|  |  | When Should AI be Used? |
+
+--- Table 1 (from Page 26) ---
+
+|  |  | The Right Formula for Deciding on AI Use
+3. Data
+1. Use Cases
+Do you have relevant data
+What are the effective,
+for the selected use
+measurable, and quickly
+cases?
+solvable use cases?
+4. Technology
+Considering the existing
+skills and available data,
+what techniques can be
+2. Skills
+applied to solve the
+Do you have the
+problem?
+necessary skills to apply
+AI techniques?
+5. Organization
+Based on the outcomes of
+concept studies, what is
+the organization's area of
+domain expertise? |
+| --- | --- | --- |
+|  |  | The Right Formula for Deciding on AI Use |
+
+--- Table 1 (from Page 27) ---
+
+|  |
+| --- |
+| Core Concepts |
+
+--- Table 1 (from Page 28) ---
+
+|  |  | Core Concepts
+Artificial
+Intelligence Artificial Intelligence: In its broadest
+sense, it refers to the ability of a computer
+or a computer-controlled robot to perform
+tasks typically requiring human
+Machine
+intelligence.
+Learning
+Machine Learning: A subfield of AI that
+learns from examples.
+Data Science: The collection of techniques
+used to extract value from large volumes
+of data.
+Data
+Science |
+| --- | --- | --- |
+|  |  | Core Concepts |
+
+--- Table 1 (from Page 29) ---
+
+|  |
+| --- |
+| Basic Terminology |
+
+--- Table 1 (from Page 30) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Basic Terminology
+Data Point
+Player → Position
+Position
+Name Height (cm) Weight (kg)
+𝑥 → 𝑦
+𝑖 𝑖
+Goalkeeper
+Player 1 182 77
+Feature
+Right Back
+Player 2 175 69
+Vector
+𝑥 = ℎ𝑒𝑖𝑔ℎ𝑡, 𝑤𝑒𝑖𝑔ℎ𝑡 , 𝑖 = 1, 2, . . . , 11.
+Center Back 𝑖
+Player 3 188 83
+Midfielder
+Player 4 190 85 𝑦 = 1, 2, …, 9.
+𝑖
+Left Winger
+Player 5 178 73
+Dataset
+Striker
+Player 6 180 75
+Midfielder
+Player 7 185 78
+Right Winger
+Player 8 179 74
+Center Back
+Player 9 183 76
+Left Winger
+Player 10 177 70
+Forward
+Player 11 174 72
+Feature Label |
+|  | nan |  | Basic Terminology |
+
+--- Table 2 (from Page 30) ---
+
+|  | nan |  | nan |
+| --- | --- | --- | --- |
+|  |  | Position |  |
+|  |  | Goalkeeper |  |
+|  |  | Right Back |  |
+|  | Center Back | nan |  |
+|  | Midfielder | nan |  |
+|  | Left Winger | nan |  |
+|  | Striker | nan |  |
+|  | Midfielder | nan |  |
+|  | Right Winger | nan |  |
+|  | Center Back | nan |  |
+|  | Left Winger | nan |  |
+|  | Forward | nan |  |
+
+--- Table 3 (from Page 30) ---
+
+| nan |  | nan | nan | nan |
+| --- | --- | --- | --- | --- |
+| Name |  | Height (cm) | Weight (kg) | nan |
+| Player 1 |  | 182 | 77 | nan |
+| Player 2 |  | 175 | 69 |  |
+| Player 3 |  | 188 | 83 | nan |
+| Player 4 |  | 190 | 85 | nan |
+| Player 5 |  | 178 | 73 | nan |
+| Player 6 |  | 180 | 75 | nan |
+| Player 7 |  | 185 | 78 | nan |
+| Player 8 |  | 179 | 74 | nan |
+| Player 9 |  | 183 | 76 | nan |
+| Player 10 |  | 177 | 70 | nan |
+| Player 11 |  | 174 | 72 | nan |
+
+--- Table 4 (from Page 30) ---
+
+|  |
+| --- |
+| 𝑥 → 𝑦
+𝑖 𝑖 |
+
+--- Table 1 (from Page 31) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Basic Terminology
+Input Output |
+|  | nan |  | Basic Terminology |
+
+--- Table 1 (from Page 32) ---
+
+|  |
+| --- |
+| What is Data? |
+
+--- Table 1 (from Page 33) ---
+
+|  |  | What is Data?
+Daily Data Production: 2.5 – 2.9 Billion GB
+This volume continues to grow steadily due to
+factors such as:
+• increased internet usage,
+• social media interactions,
+• growing data usage by businesses,
+• the widespread adoption of smart devices, and
+• the expansion of innovative technologies like the
+Internet of Things (IoT). |
+| --- | --- | --- |
+|  |  | What is Data? |
+
+--- Table 1 (from Page 34) ---
+
+|  |  | What is Data?
+Even if your data
+is coal, with
+proper
+classification
+and processing,
+it can turn into a
+diamond. |
+| --- | --- | --- |
+|  |  | What is Data? |
+
+--- Table 1 (from Page 35) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | DIKW Pyramid
+Data→ Information → Knowledge → Wisdom |
+|  | nan |  | DIKW Pyramid |
+
+--- Table 1 (from Page 36) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | DIKW Pyramid
+Knowledge…
+Information: Processed, organized, or
+structured data that gains meaning
+through contextual or relational
+connections.
+Data: Raw facts and figures without
+context. On their own, they may be
+qualitative or quantitative, but they do not
+carry meaning until interpreted. |
+|  | nan |  | DIKW Pyramid |
+
+--- Table 1 (from Page 37) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | DIKW Pyramid
+Wisdom:
+The highest level of understanding. It
+involves the application of knowledge to
+enable sound and ethical decisions and
+predictions about the future. Wisdom is
+knowing what the next step should be,
+what needs to be done in the long term,
+and why it matters.
+Knowledge:
+A synthesis of information from various sources
+that provides a more comprehensive
+understanding of a topic or situation. Acquired
+knowledge is information combined with
+experience, context, interpretation, and
+reflection. |
+|  | nan |  | DIKW Pyramid |
+
+--- Table 1 (from Page 38) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | DIKW Pyramid
+Data • 3024 x 4032 photo.
+Information • A cat.
+• My neighbor’s cat,
+Knowledge
+Sütlaç. |
+|  | nan |  | DIKW Pyramid |
+
+--- Table 2 (from Page 38) ---
+
+|  |
+| --- |
+| • 3024 x 4032 photo. |
+
+--- Table 1 (from Page 39) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Data-Driven Approach
+The term "data-driven" refers to a
+decision-making approach based on
+concrete data and analysis rather than
+intuition or guesswork.
+Today, businesses, governments, and other
+organizations adopt the data-driven
+approach to guide their strategic decisions,
+policies, and improvements.
+This approach goes beyond intuitive
+predictions and aims to make more
+conscious and objective decisions by
+leveraging the power of data and analytics. |
+|  | nan |  | Data-Driven Approach |
+
+--- Table 1 (from Page 40) ---
+
+|  |
+| --- |
+| Data Types |
+| Büyük Veri ve Yapay Zeka Uygulamaları Dairesi Başkanlığı |
+
+--- Table 1 (from Page 41) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Structured vs. Unstructured Data
+• Can be viewed in rows,
+•Cannot be viewed in rows,
+columns, and relational
+columns, or relational
+databases
+databases
+• Numbers, dates, and
+•Images, audio, video, word
+strings
+processing files, emails,
+spreadsheets
+• Comprises
+approximately 20% of
+•Comprises approximately
+enterprise data
+80% of enterprise data
+(Gartner)
+(Gartner)
+• Requires less storage
+•Requires more storage
+space
+space
+• Easier to manage and
+•Harder to manage and
+protect with traditional
+protect with legacy
+solutions
+solutions |
+|  | nan |  | Structured vs. Unstructured Data |
+
+--- Table 1 (from Page 42) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Structured vs. Unstructured Data
+EXAMPLE STRUCTURED PART UNSTRUCTURED PART
+Who called, who answered, Audio recording of the
+Phone Calls
+and the time of the call conversation
+Date of submission, who
+Content of open-ended
+Insurance Forms filled it out, who wrote it,
+questions
+and the type of request
+Date published, host name, Audio recording and
+Podcasts
+and podcast category transcript of the podcast
+Timestamp, source
+Server Logs microservice, and log level Content of the log
+(info, error, debug, etc.) |
+|  | nan |  | Structured vs. Unstructured Data |
+
+--- Table 2 (from Page 42) ---
+
+| EXAMPLE | STRUC | UNSTRUCTURED PART |
+| --- | --- | --- |
+| Phone Calls | Who called, who answered,
+and the time of the call | Audio recording of the
+conversation |
+| Insurance Forms | Date of submission, who
+filled it out, who wrote it,
+and the type of request | Content of open-ended
+questions |
+| Podcasts | Date published, host name,
+and podcast category | Audio recording and
+transcript of the podcast |
+| Server Logs | Timestamp, source
+microservice, and log level
+(info, error, debug, etc.) | Content of the log |
+
+--- Table 1 (from Page 43) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Real vs. Synthetic Data
+REAL DATA SYNTHETİC DATA
+• Data obtained from • Data derived from real
+natural environments data or entirely created
+and originating from through artificial means,
+real-world events or possessing similar
+situations. characteristics to real-
+world data but not
+directly based on actual
+events or behaviors. |
+|  | nan |  | Real vs. Synthetic Data |
+
+--- Table 1 (from Page 44) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Biased Data
+• It refers to the inadequacy of
+available data to represent the
+problem space, population, or the
+phenomenon being studied.
+• In most large data spaces, it is
+observed that the data is biased.
+• If the data used for training a model
+is biased, the model outputs are
+likely to be biased as well. |
+|  | nan |  | Biased Data |
+
+--- Table 1 (from Page 45) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Biased Data
+A model learns from the data it is given —
+biased input results in biased output. |
+|  | nan |  | Biased Data |
+
+--- Table 1 (from Page 46) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | High-Quality Data
+AI applications succeed when
+they are powered by the right
+amount of quality data. |
+|  | nan |  | High-Quality Data |
+
+--- Table 1 (from Page 47) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | High-Quality Data
+Clean Data: Data that has been cleaned of inconsistencies and errors.
+Relevant Data: Data that is directly related to the problem and
+contributes to its solution.
+Diversity: Data that includes different scenarios and variations to improve
+model generalization.
+Balanced Data: Data that fairly represents each class in classification
+problems and does not contain bias.
+Up-to-Date Data: Data that reflects the current state of the problem and
+has not lost its relevance.
+Accessibility: Data that can be easily accessed and processed when
+needed.
+Legal Compliance: Data that is collected and used in accordance with
+legal regulations. |
+|  | nan |  | High-Quality Data |
+
+--- Table 1 (from Page 48) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | High-Quality Data
+So, how do we obtain high-quality
+data? |
+|  | nan |  | High-Quality Data |
+
+--- Table 1 (from Page 49) ---
+
+|  |
+| --- |
+| Data Preprocessing |
+
+--- Table 1 (from Page 50) ---
+
+| nan |  | nan | nan |
+| --- | --- | --- | --- |
+|  |  |  | Data Preprocessing
+Consists of 6 stages:
+•Data Collection
+•Data Operations
+•Modeling and Development
+•Deployment
+•Results Collection
+•Validation
+Transitions between steps do not have to be sequential. |
+|  | nan |  | Data Preprocessing |
+
+--- Table 1 (from Page 51) ---
+
+|  |  | An Overview of Data Preprocessing |
+| --- | --- | --- |
+|  |  | An Overview of Data Preprocessing |
+
+--- Table 1 (from Page 52) ---
+
+|  |
+| --- |
+| Feature Engineering |
+
+--- Table 1 (from Page 53) ---
+
+|  |  | What is Feature Engineering?
+Feature engineering is the
+process of preparing datasets to ❝ Coming up with features is difficult, time-
+consuming, requires expert knowledge. ‘Applied
+be used in machine learning
+machine learning’ is basically feature engineering.❞
+models.
+Andrew NG
+In this process, more
+meaningful and modeling-
+relevant features are extracted,
+selected, transformed, and
+created from raw data. |
+| --- | --- | --- |
+|  |  | What is Feature Engineering? |
+
+--- Table 1 (from Page 54) ---
+
+|  |  | What is Feature Engineering?
+Cartesian
+Coordinate System
+Transformed Space
+Original Space
+(𝑥, 𝑦)
+(𝜃, 𝑟)
+Polar Coordinate
+System |
+| --- | --- | --- |
+|  |  | What is Feature Engineering? |
+
+--- Table 1 (from Page 55) ---
+
+|  |  | What is Feature Engineering?
+Structuring Phase
+Unstructured Feature Extraction and New
+Data Learning Unstructured Data
+s
+e
+c Data Final
+r
+u Merging Dataset Modeling
+o
+S
+a
+t a Structured Feature Enhancement, Optimally
+D Creation, and Selection
+Data Structured Data
+Understanding Optimization Evaluation |
+| --- | --- | --- |
+|  |  | What is Feature Engineering? |
+
+--- Table 1 (from Page 56) ---
+
+|  |
+| --- |
+| Good Practice Examples |
+
+--- Table 1 (from Page 57) ---
+
+|  |  | Good Practice Examples
+Turkish Brain Project
+The Digital Eye - Mammography
+Digital Youth Artificial Intelligence Ecosystem
+AI Transformation in the Public Sector (KAYZED) |
+| --- | --- | --- |
+|  |  | Good Practice Examples |
+
+--- Table 1 (from Page 58) ---
+
+|  |
+| --- |
+| Thank You |

@@ -1,0 +1,14 @@
+{
+  "pdf_name": "AI 4.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 4.pdf",
+  "pages": 128,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:18:40.709005",
+  "last_updated": "2026-07-13T21:18:40.709017",
+  "cleaned": false,
+  "errors": []
+}

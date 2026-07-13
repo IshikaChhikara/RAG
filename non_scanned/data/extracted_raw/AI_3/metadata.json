@@ -1,0 +1,14 @@
+{
+  "pdf_name": "AI 3.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 3.pdf",
+  "pages": 9,
+  "text_extracted": true,
+  "tables_extracted": false,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:18:08.093495",
+  "last_updated": "2026-07-13T21:18:08.093508",
+  "cleaned": false,
+  "errors": []
+}

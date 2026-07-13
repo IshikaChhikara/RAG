@@ -1,0 +1,17 @@
+{
+  "pdf_name": "AI 8.pdf",
+  "pdf_path": "/Users/apple/Downloads/RAG/non_scanned/input_pdfs/AI 8.pdf",
+  "pages": 104,
+  "text_extracted": true,
+  "tables_extracted": true,
+  "images_extracted": true,
+  "is_searchable": true,
+  "processing_status": "completed",
+  "processed_at": "2026-07-13T21:22:00.113845",
+  "last_updated": "2026-07-13T21:22:09.832200",
+  "cleaned": true,
+  "errors": [],
+  "cleaned_at": "2026-07-13T21:22:09.832192",
+  "raw_text_size": 164468,
+  "cleaned_text_size": 150940
+}
