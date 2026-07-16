@@ -1,5 +1,7 @@
 from pathlib import Path
 import re
+import time
+import json
 
 from chunking import TextChunker
 from embeddings import EmbeddingGenerator
@@ -11,6 +13,7 @@ ROOT = Path("../non_scanned/data/cleaned")
 chunker = TextChunker(chunk_size=500, overlap=100)
 embedder = EmbeddingGenerator()
 db = QdrantDB()
+PROGRESS_FILE = "progress.json"
 
 all_chunks = []
 all_payloads = []
@@ -27,7 +30,11 @@ for folder in ROOT.iterdir():
         continue
 
     print(f"Reading {folder.name}")
-    db.delete_by_source(folder.name)
+    try:
+        if not Path(PROGRESS_FILE).exists():
+            db.delete_by_source(folder.name)
+    except:
+        pass
 
     text = text_file.read_text(encoding="utf-8")
 
@@ -63,23 +70,45 @@ print(f"\nTotal Chunks: {len(all_chunks)}")
 
 all_embeddings = []
 
-batch_size = 200
+start_batch = 0
 
-for i in range(0, len(all_chunks), batch_size):
+if Path(PROGRESS_FILE).exists():
+    with open(PROGRESS_FILE, "r") as f:
+        start_batch = json.load(f)["batch"]
+
+print(f"Starting from batch {start_batch + 1}")
+batch_size = 100
+
+for i in range(start_batch * batch_size, len(all_chunks), batch_size):
 
     print(f"Embedding batch {i//batch_size + 1}")
 
     batch = all_chunks[i:i+batch_size]
 
     print(f"Embedding batch {i//batch_size + 1} started...")
-    vectors = embedder.generate_embeddings(batch)
+    while True:
+        try:
+            vectors = embedder.generate_embeddings(batch)
+            break
+        except Exception as e:
+            print(e)
+            print("Quota reached. Waiting 60 seconds...")
+            time.sleep(60)
+             
+    payload_batch = all_payloads[i:i+batch_size]
+    collections = db.client.get_collections().collections
+    names = [c.name for c in collections]
+
+    if db.collection_name not in names:
+        db.create_collection(vector_size=len(vectors[0]))
+
+    db.insert(vectors, payload_batch)
+
     print(f"Embedding batch {i//batch_size + 1} completed.")
 
-    all_embeddings.extend(vectors)
+    with open(PROGRESS_FILE, "w") as f:
+        json.dump({"batch": (i // batch_size) + 1}, f)
 
-print("Embeddings generated.")
-
-db.create_collection(vector_size=len(all_embeddings[0]))
-
-db.insert(all_embeddings, all_payloads)
+if Path(PROGRESS_FILE).exists():
+    Path(PROGRESS_FILE).unlink()
 print("Ingestion Completed Successfully!")

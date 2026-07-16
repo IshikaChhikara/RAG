@@ -13,6 +13,9 @@ def main():
     db = QdrantDB()
 
     results = db.search(query_vector)
+    if not results:
+        print("No matching documents found.")
+        return
 
     print("\nTop Results\n")
 
@@ -29,6 +32,7 @@ def main():
 
         text = payload.get("text")
 
+        text = payload.get("text", "")
         print(text[:400])
 
 
