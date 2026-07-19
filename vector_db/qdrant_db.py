@@ -46,10 +46,23 @@ class QdrantDB:
     
     def delete_by_source(self, source):
         from qdrant_client.models import Filter, FieldCondition, MatchValue
+
+        collections = self.client.get_collections().collections
+        names = [c.name for c in collections]
+
+        if self.collection_name not in names:
+            print("Collection doesn't exist yet. Skipping delete.")
+            return
+
         self.client.delete(
             collection_name=self.collection_name,
             points_selector=Filter(
-                must=[FieldCondition(key="source", match=MatchValue(value=source))]
+                must=[
+                    FieldCondition(
+                        key="source",
+                        match=MatchValue(value=source)
+                    )
+                ]
             )
         )
 
